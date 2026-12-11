@@ -17,7 +17,7 @@ Four moves.
 
 ## Make the sample defensible
 
-For each decision type, set a review frequency and a minimum sample size or proportion. Set these according to decision volume, impact, risk, variability and the time needed for competent review. State the population and period from which the sample is drawn, the random and risk-based selection methods, the sample actually completed, and any shortfall. Increase sampling after incidents, material changes, complaints or repeated exceptions. A sample that excludes quiet failures is not representative.
+For each decision type, set a review frequency and a minimum sample size or proportion. Set these according to decision volume, impact, risk, variability and the time needed for competent review. State the population and period from which the sample is drawn, the random and risk-based selection methods, the sample actually completed, and any shortfall. Use the Decision ID to identify the decision type and a Case ID where a particular reviewed decision becomes an escalation or incident. Increase sampling after incidents, material changes, complaints or repeated exceptions. A sample that excludes quiet failures is not representative.
 
 ## Workload honesty
 
@@ -29,17 +29,17 @@ Review the oversight plan at least quarterly, and sooner after a material system
 
 ## The artifact: the oversight acceptance record
 
-Use one row per reviewed decision. Keep the record short on purpose, because a record nobody has time to write protects nobody. Use a common evidence or case reference so the same decision can be traced through the inventory, escalation and incident records.
+Use one row per reviewed decision. Keep the record short on purpose, because a record nobody has time to write protects nobody. Use the stable Decision ID to connect the decision type across documents. Where a specific event is challenged or becomes an incident, use its unique Case ID; record evidence references separately.
 
 **Sampling plan**
 
-| Decision type | Population and period | Selection method | Frequency / minimum sample | Reviewer hours available | Plan reviewed |
+| Decision ID / decision type | Population and period | Selection method | Frequency / minimum sample | Sample completed / shortfall | Reviewer hours available | Plan reviewed |
 |---|---|---|---|---|---|
 |  |  | [Random / risk-based / both] |  |  | [Date] |
 
 **Decision review record**
 
-| Date | Decision / case reference | Reviewer | What was examined | Verdict | Action, owner and due date | Evidence reference |
+| Date | Decision ID | Case ID (if applicable) | Reviewer | What was examined | Verdict | Action, owner and due date | Evidence reference |
 |---|---|---|---|---|---|---|
 | YYYY-MM-DD | [Decision or transaction reference] | [Name / role] | [Decision, relevant inputs, outcome] | [Accepted / challenged / escalated] | [Action, owner, due date, or none] |  |
 
