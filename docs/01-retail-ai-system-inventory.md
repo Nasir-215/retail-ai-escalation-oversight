@@ -8,7 +8,7 @@ A tool inventory tells you what you bought. A decision inventory tells you what 
 
 ## What to capture
 
-For every AI-assisted decision, record:
+For every AI-assisted decision, assign a stable Decision ID and record:
 
 1. The decision, in plain words, and where it happens: store, channel or back office.
 2. The system or model that assists it, and the vendor if third party.
@@ -27,9 +27,9 @@ In a 105 store operation I helped run, most of these existed in some form withou
 
 ## The artifact: Retail AI decision inventory register
 
-Use one row for each decision AI assists. Record the actual system and authority path, not what a policy says should happen. Apply the retailer's documented risk criteria consistently. If a field cannot be completed, mark it "unknown", assign an owner and due date, and track it to closure. Do not treat a blank as evidence that no AI is involved.
+Use one row for each decision AI assists. Give each decision type a stable Decision ID and use it consistently in the escalation, oversight, accountability and incident records. Record the actual system and authority path, not what a policy says should happen. Apply the retailer's documented risk criteria consistently. If a field cannot be completed, mark it "unknown", assign an owner and due date, and track it to closure. Do not treat a blank as evidence that no AI is involved.
 
-| Decision / location | System, model and vendor | Impact / risk rating | AI autonomy and human control | Accountable owner / deputy | Override route and evidence reference | Last / next review |
+| Decision ID and decision / location | System, model and vendor | Impact / risk rating | AI autonomy and human control | Accountable owner / deputy | Override route and evidence reference | Last / next review |
 |---|---|---|---|---|---|---|
 | Pricing and markdowns |  |  |  |  |  |  |
 | Promotions and personalized offers |  |  |  |  |  |  |
@@ -40,4 +40,4 @@ Use one row for each decision AI assists. Record the actual system and authority
 | Loss prevention flagging |  |  |  |  |  |  |
 | Customer service triage and chat |  |  |  |  |  |  |
 
-This inventory is the foundation for the four documents that follow: escalation, human oversight, operational accountability and incident management. An organization that cannot fill this page cannot honestly claim any of the four.
+A Decision ID identifies a decision type, not an individual transaction or incident. Use a separate Case ID for each specific escalation or incident, and record evidence references that point to the relevant logs or supporting records. This inventory is the foundation for the four documents that follow: escalation, human oversight, operational accountability and incident management. An organization that cannot fill this page cannot honestly claim any of the four.
