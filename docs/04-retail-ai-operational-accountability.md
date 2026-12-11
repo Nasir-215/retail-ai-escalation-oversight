@@ -29,9 +29,9 @@ Review ownership at least quarterly, and immediately after a role change, system
 
 ## The artifact: the retail AI accountability register
 
-Use one row per decision, covering the same decisions as the inventory. A blank is not evidence: mark unknown and assign an owner and due date. Two decisions can share an owner. A row with no accountable owner means the machine decides alone.
+Use one row per Decision ID, covering the same decisions as the inventory. Keep the Decision ID stable when people, systems or vendors change, and update the register rather than creating an unlinked duplicate. A blank is not evidence: mark unknown and assign an owner and due date. Two decisions can share an owner. A row with no accountable owner means the machine decides alone.
 
-| Decision / evidence reference | Accountable owner (name and role) | Deputy and delegated authority | What the owner is accountable for | Vendor / third party | Last / next review |
+| Decision ID / decision | Accountable owner (name and role) | Deputy and delegated authority | What the owner is accountable for | Vendor / third party | Last / next review |
 |---|---|---|---|---|---|
 | [Decision from inventory] | [Named person] | [Name, role, limits] | [Risk, thresholds, escalation, oversight, records, incident response] | [Vendor / third party / none] | [Dates or unknown] |
 
