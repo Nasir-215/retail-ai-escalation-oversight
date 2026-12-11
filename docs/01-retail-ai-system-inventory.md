@@ -10,13 +10,14 @@ A tool inventory tells you what you bought. A decision inventory tells you what 
 
 For every AI-assisted decision, record:
 
-1. The decision, in plain words: refund approved, markdown set, shift scheduled.
-2. Where it happens: store, channel, back office.
-3. The system or model that assists it, and the vendor if third party.
-4. The named human who owns the decision.
-5. Who can override, and where the system enforces that override.
-6. What the log records, and for how long.
-7. When it was last reviewed.
+1. The decision, in plain words, and where it happens: store, channel or back office.
+2. The system or model that assists it, and the vendor if third party.
+3. The decision's impact and risk rating, using criteria the retailer defines. Consider customer rights, financial exposure, safety, employment, scale and reversibility.
+4. The degree of AI autonomy: information only, recommendation, decision subject to human approval, or decision made automatically.
+5. The human control: who reviews, who can stop or reverse the outcome, and where that authority is technically enforced.
+6. The accountable human owner, plus the deputy who provides continuity when the owner is unavailable.
+7. What the log records, where it is held, how long it is retained, and the evidence reference used to trace a review or incident.
+8. The last review date and next scheduled review. Review at least quarterly, and sooner after a material system, process, vendor or risk change.
 
 ## Where to look in retail
 
@@ -26,9 +27,9 @@ In a 105 store operation I helped run, most of these existed in some form withou
 
 ## The artifact: Retail AI decision inventory register
 
-Use one row for each decision AI assists. Record the actual system and authority path, not what a policy says should happen. If a field cannot be completed, mark it "unknown" and assign an owner and due date to resolve it. Do not treat a blank as evidence that no AI is involved.
+Use one row for each decision AI assists. Record the actual system and authority path, not what a policy says should happen. Apply the retailer's documented risk criteria consistently. If a field cannot be completed, mark it "unknown", assign an owner and due date, and track it to closure. Do not treat a blank as evidence that no AI is involved.
 
-| Decision assisted | Where it happens | System/model and vendor | Accountable human owner | Override authority and route | Log location and retention | Last reviewed |
+| Decision / location | System, model and vendor | Impact / risk rating | AI autonomy and human control | Accountable owner / deputy | Override route and evidence reference | Last / next review |
 |---|---|---|---|---|---|---|
 | Pricing and markdowns |  |  |  |  |  |  |
 | Promotions and personalized offers |  |  |  |  |  |  |
@@ -39,4 +40,4 @@ Use one row for each decision AI assists. Record the actual system and authority
 | Loss prevention flagging |  |  |  |  |  |  |
 | Customer service triage and chat |  |  |  |  |  |  |
 
-This inventory is the foundation for the four documents that follow: escalation, human oversight, operational accountability, incident management. An organization that cannot fill this page cannot honestly claim any of the four.
+This inventory is the foundation for the four documents that follow: escalation, human oversight, operational accountability and incident management. An organization that cannot fill this page cannot honestly claim any of the four.
