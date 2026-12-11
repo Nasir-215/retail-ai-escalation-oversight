@@ -45,17 +45,17 @@ Feed findings into the decision inventory, escalation route, oversight sample an
 
 ## The artifact: the retail AI incident record
 
-Use one page per incident. A blank is not evidence: mark unknown, assign an investigation owner and due date. Use the same case/evidence reference in related escalation and oversight records.
+Use one page per incident. A blank is not evidence: mark unknown, assign an investigation owner and due date. Use the stable Decision ID to identify the decision type involved. Assign a unique Case ID to this incident and use that Case ID in related escalation and oversight records. Record evidence references separately; they should point to the underlying logs, outputs, communications or other supporting material.
 
 | Field | Incident record |
 |---|---|
-| Case / evidence reference and severity | [Unique reference / critical, high or standard] |
+| Case ID and severity | [Unique incident reference / critical, high or standard] |
 | Date and time detected | [YYYY-MM-DD, HH:MM, time zone] |
 | How detected | [Customer complaint / staff report / monitoring / oversight / vendor / other] |
-| Incident category and decision type | [Category above; decision and system reference] |
+| Decision ID and incident category | [Decision type / category above] |
 | Customers / employees / stores affected | [Known scope; mark unknown if not established] |
 | Containment and manual fallback | [What was stopped, when, and alternative used] |
-| Evidence preserved | [Logs, inputs, outputs, versions, access records, location] |
+| Evidence references and preservation | [Log or evidence IDs, inputs, outputs, versions, access records, secure location] |
 | Who was notified and when | [Customer / vendor / internal teams / authority, deadline and time] |
 | Root cause and investigation owner | [Finding or unknown; named owner and due date] |
 | Corrective action and owner | [What changed; named person and due date] |
