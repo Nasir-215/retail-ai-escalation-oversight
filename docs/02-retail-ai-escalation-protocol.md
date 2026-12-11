@@ -14,13 +14,25 @@ Most retailers design only the first. The second gets treated as weakness, the t
 
 ## The authority matrix
 
-For every escalated decision, five questions.
+For every escalated decision, answer five questions.
 
-1. What triggers escalation.
-2. Who responds first, by name or role.
-3. Who can override, and at what level of the decision.
-4. How fast a response is owed, to the customer too, not just the ledger.
-5. What the record must show afterwards.
+1. What triggers escalation, and how is its severity assessed?
+2. Who responds first, by name or role, and who is the designated deputy?
+3. Who can override, pause or reverse the decision, and at what level?
+4. How quickly must the issue be acknowledged, acted on and communicated to the customer?
+5. What decision, intervention and evidence reference must be recorded?
+
+The accountable owner remains answerable for the decision. A deputy provides continuity when that owner is unavailable; the deputy's delegated authority and limits must be explicit.
+
+## Severity and response targets
+
+The following are starting points for a retailer to calibrate, not universal legal deadlines. Set stricter targets where customer impact, trading conditions, contractual commitments or law require them.
+
+- **Critical:** ongoing or imminent material customer harm, significant financial exposure, safety concern, suspected security compromise or a potentially reportable incident. Acknowledge immediately through the designated route, contain or decide on containment within one hour, and provide affected customers with an appropriate update as soon as practicable.
+- **High:** material decision errors or repeated failures with a meaningful customer or operational impact, but no immediate threat requiring the critical route. Acknowledge within one business hour and assign an action owner and response plan within four business hours.
+- **Standard:** isolated, lower-impact challenge or exception. Acknowledge within one business day and assign a resolution target appropriate to the decision and customer commitment.
+
+If the first responder does not acknowledge within the target, route automatically to the named deputy, then to the accountable owner or designated senior duty manager. A queue without a staffed fallback is not an escalation route. Record the actual response times and any missed target.
 
 ## The refund override test
 
@@ -38,17 +50,17 @@ Two failure modes I have seen in real operations. Escalation to nowhere: the que
 
 ## The artifact: Retail AI escalation and override matrix
 
-Complete one row for each decision in the inventory. Set response deadlines that reflect customer impact, store trading conditions, legal obligations and available staffing. A deadline without a named, staffed responder is not an operational control.
+Complete one row for each decision in the inventory. Set response deadlines that reflect customer impact, store trading conditions, legal obligations and available staffing. Identify a deputy and a route that works outside normal office hours where needed. Record each case under a reference that can be followed across the inventory, oversight and incident records.
 
-| Decision / trigger | First responder (role) | Override authority and level | Response deadline (including customer update) | Required record and location |
-|---|---|---|---|---|
-| Refund approval withdrawn before settlement |  |  |  |  |
-| Refund refused or restricted by AI recommendation |  |  |  |  |
-| Pricing or markdown recommendation challenged |  |  |  |  |
-| Staffing or scheduling recommendation challenged |  |  |  |  |
-| Replenishment or demand forecast exception |  |  |  |  |
-| Loss-prevention flag disputed |  |  |  |  |
-| Customer service triage or automated response disputed |  |  |  |  |
-| Customer complaint, appeal or chargeback |  |  |  |  |
+| Decision / trigger | Severity | First responder / deputy | Override authority and fallback route | Acknowledgement / action target | Customer update and evidence reference |
+|---|---|---|---|---|---|
+| Refund approval withdrawn before settlement |  |  |  |  |  |
+| Refund refused or restricted by AI recommendation |  |  |  |  |  |
+| Pricing or markdown recommendation challenged |  |  |  |  |  |
+| Staffing or scheduling recommendation challenged |  |  |  |  |  |
+| Replenishment or demand forecast exception |  |  |  |  |  |
+| Loss-prevention flag disputed |  |  |  |  |  |
+| Customer service triage or automated response disputed |  |  |  |  |  |
+| Customer complaint, appeal or chargeback |  |  |  |  |  |
 
-For each row, test whether the escalation route is staffed, whether the authorised person can actually change or stop the outcome, and whether the system records the intervention. If a row in the inventory has no matching row here, the machine may be deciding alone.
+For each row, test whether the escalation route is staffed, whether the authorized person can actually change or stop the outcome, and whether the system records the intervention. If a row in the inventory has no matching row here, the machine may be deciding alone.
