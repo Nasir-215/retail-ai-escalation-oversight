@@ -50,9 +50,9 @@ Two failure modes I have seen in real operations. Escalation to nowhere: the que
 
 ## The artifact: Retail AI escalation and override matrix
 
-Complete one row for each decision in the inventory. Set response deadlines that reflect customer impact, store trading conditions, legal obligations and available staffing. Identify a deputy and a route that works outside normal office hours where needed. Record each case under a reference that can be followed across the inventory, oversight and incident records.
+Complete one row for each Decision ID in the inventory. The accountable owner remains responsible for the decision; identify the first responder and deputy for each route. Set response deadlines that reflect customer impact, store trading conditions, legal obligations and available staffing. Identify a deputy and a route that works outside normal office hours where needed. For each actual escalation, create a unique Case ID and link it to the relevant Decision ID. Record evidence references separately so the case can be traced across the inventory, oversight and incident records.
 
-| Decision / trigger | Severity | First responder / deputy | Override authority and fallback route | Acknowledgement / action target | Customer update and evidence reference |
+| Decision ID / trigger | Severity | Accountable owner | First responder / deputy | Override authority and fallback route | Acknowledgement / action target | Customer update / evidence reference |
 |---|---|---|---|---|---|
 | Refund approval withdrawn before settlement |  |  |  |  |  |
 | Refund refused or restricted by AI recommendation |  |  |  |  |  |
